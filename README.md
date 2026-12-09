@@ -2,7 +2,7 @@
 
 An interactive, single-file dashboard examining how frontier AI is accelerating cyber risk, and what that means for remediation strategy, control priorities, and board oversight.
 
-It is built as one self-contained `index.html` (React via CDN) — no build step. Open the file in any modern browser, or view it live via GitHub Pages if enabled for this repository.
+It is built as one `index.html` with React and Babel served from `vendor/` — no build step and no outside scripts. Open the file in any modern browser, or view it live via GitHub Pages if enabled for this repository.
 
 ## Contents
 

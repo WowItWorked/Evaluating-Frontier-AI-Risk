@@ -12,10 +12,8 @@
 <meta property="og:url" content="https://emergingtechrisk.com/Evaluating-Frontier-AI-Risk/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Evaluating Frontier AI Risk">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300..800;1,400..600&family=Source+Serif+4:opsz,wght@8..60,400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import url('fonts/fonts.css');
 :root{
 --pnc-orange:#F58025;--pnc-orange-600:#E06E14;--pnc-orange-700:#C75E0B;--pnc-orange-100:#FDEAD7;--pnc-orange-050:#FEF6EE;
 --pnc-blue:#0069AA;--pnc-blue-600:#005A93;--pnc-blue-700:#004A79;--pnc-blue-100:#D7EBF5;--pnc-blue-050:#EFF7FB;
@@ -85,9 +83,9 @@ html{scroll-behavior:smooth;}
 <body>
 <div id="root"></div>
 
-<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script crossorigin src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="vendor/babel.min.js"></script>
 
 <script type="text/babel" data-presets="react">
 const { useState, useEffect, useRef } = React;
