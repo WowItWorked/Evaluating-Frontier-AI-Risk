@@ -32,6 +32,10 @@
 *{box-sizing:border-box;}
 html,body{margin:0;}
 .print-only{display:none;}
+.etr-foot{max-width:1180px;margin:0 auto;padding:8px 24px 24px;border-top:1px solid var(--line-2);}
+.etr-foot .legal{display:flex;flex-wrap:wrap;margin-left:-12px;}
+.etr-foot .legal a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 12px;font-size:13px;font-weight:600;color:var(--fg-1);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px;}
+.etr-foot .legal a:hover{text-decoration-color:currentColor;}
 .mobilenav{display:none;}
 @keyframes fadeUp{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
 @media print{
@@ -49,6 +53,10 @@ html,body{margin:0;}
   section h2{break-after:avoid;}
   #grp1,#grp2,#grp3{break-before:auto;margin-top:18px!important;}
   .print-only{display:block!important;}
+  .etr-foot{border-top:0;padding:12px 0 0;}
+  .etr-foot .legal{margin-left:0;}
+  .etr-foot .legal a{min-height:0;padding:0 12px 0 0;}
+  .etr-foot .legal a::after{content:" (" attr(data-print) ")";font-weight:400;}
   #printfooter{position:fixed;bottom:5mm;left:0;right:0;text-align:center;font-size:9px;letter-spacing:.04em;color:#97A0A8;}
 }
 html{scroll-behavior:smooth;}
@@ -1188,6 +1196,9 @@ class Dashboard extends React.Component {
           </div>
 
         </main>
+        <footer className="etr-foot">
+          <nav className="legal" aria-label="Site policies"><a href="../terms.html" data-print="emergingtechrisk.com/terms.html">Terms</a><a href="../privacy.html" data-print="emergingtechrisk.com/privacy.html">Privacy</a></nav>
+        </footer>
       </div>
     );
   }
